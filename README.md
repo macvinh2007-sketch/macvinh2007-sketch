@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Hi,%20I'm%20Mạc Phúc Vinh%20👋&fontSize=56&animation=fadeIn&fontAlignY=40" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Hi,%20I'm%20Vinh%20👋&fontSize=56&animation=fadeIn&fontAlignY=40" width="100%" />
 </p>
 
 ## 🚀 Về Tôi (About Me)
